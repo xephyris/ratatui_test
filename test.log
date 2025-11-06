@@ -1,0 +1,26 @@
+[2m2025-11-06T06:54:12.641536Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m awefjiwajfeipojdsoifjaioawejofisdjofisjdiofjoeiwojifjsdokfaljdskf;aVD9G1PSCn2D83gSh29uqsChABDGzFKG9
+[2m2025-11-06T06:54:12.648114Z[0m [32m INFO[0m [2mlibp2p_swarm[0m[2m:[0m [3mfiller1[0m[2m=[0m12D3KooWKampNGjzm7Xnv5qtoXK7ynsFbqafW3mxb3DZgXYZYvFA
+[2m2025-11-06T06:54:12.649219Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Filler text with space [3maddress[0m[2m=[0mmore/filler/text
+[2m2025-11-06T06:54:12.649344Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Filler text with space [3maddress[0m[2m=[0m1more/1filler/1text
+[2m2025-11-06T06:54:12.649428Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Filler text with space [3maddress[0m[2m=[0m2more/2filler/2text
+[2m2025-11-06T06:54:12.649533Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Filler text with space [3maddress[0m[2m=[0m3more/3filler/3text
+[2m2025-11-06T06:54:12.649794Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Filler text with space [3maddress[0m[2m=[0m4more/4filler/4text
+[2m2025-11-06T06:54:12.649883Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Filler text with space [3maddress[0m[2m=[0m5more/5filler/5text
+[2m2025-11-06T06:54:12.649964Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Filler text with space [3maddress[0m[2m=[0m6more/6filler/6text
+[2m2025-11-06T06:54:12.650062Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Filler text with space [3maddress[0m[2m=[0m7more/7filler/7text
+[2m2025-11-06T06:54:13.648989Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m 
+[2m2025-11-06T06:54:13.649469Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Filling Text: aquickbrownfoxjumpsoverthelazydogaquickbrownfoxjumpsoverthelazydog
+[2m2025-11-06T06:54:13.737113Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Relay told us our observed address more/longer/filler/text
+[2m2025-11-06T06:54:14.011475Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m  { id: Id("aquickbrownfoxjumpsoverthelazydog9"), address: more/filler/text }
+[2m2025-11-06T06:54:14.011571Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m TempReplacementText { id: PeerId("aquickbrownfoxjumpsoverthelazydog"), address: 1more/1filler/1text }
+[2m2025-11-06T06:54:14.011631Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m TempReplacementText { id: PeerId("aquickbrownfoxjumpsoverthelazydog"), address: 2more/2filler/2text }
+[2m2025-11-06T06:54:14.011686Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m TempReplacementText { id: PeerId("aquickbrownfoxjumpsoverthelazydog"), address: 3more/3filler/3text }
+[2m2025-11-06T06:54:14.011748Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m TempReplacementText { id: PeerId("aquickbrownfoxjumpsoverthelazydog"), address: 4more/4filler/4text }
+[2m2025-11-06T06:54:14.011833Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m TempReplacementText { address: 4more/4filler/4text }
+[2m2025-11-06T06:54:14.011904Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m A Quick Brown Fox Jumps Over the Lazy Dog
+[2m2025-11-06T06:54:14.011931Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Finished retrieving addresses
+[2m2025-11-06T06:54:14.012059Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Subscribed to Topic test-net
+[2m2025-11-06T06:54:15.012380Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m [3mevent[0m[2m=[0mPushed { id: RandomId(1), peer_id: PeerId("aquickbrownfoxjumpsoverthelazydog"), info: Info { key: Key { key: SomeKey(Key(compressed): aquickbrownfoxjumpsoverthelazydog1234567890) }, protocol_version: "/TODO/0.0.1", agent_version: "", listen_addrs: [, signed_peer_record: None } }
+[2m2025-11-06T06:54:15.012463Z[0m [32m INFO[0m [2mtemp::log[0m[2m:[0m Log file name mpNGjzm7Xnv5qtoXK7ynsFbqafW3mxb3DZgXYZYvFA.log
+[2m2025-11-06T06:54:15.068170Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Accepted our reservation request
+[2m2025-11-06T06:54:15.068396Z[0m [32m INFO[0m [2mtemp::client[0m[2m:[0m Listening on address [3maddress[0m[2m=[0mAQuickBrownFoxJumpsOverTheLazyDog
